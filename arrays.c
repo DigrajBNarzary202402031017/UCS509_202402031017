@@ -15,9 +15,9 @@ int main()
     for(i=0;i<size;i++){
         printf("%d ",array[i]);
     }
-    printf("]\n");
+    printf("]");
     //Find the smallest number in the array
-    printf("Smallest number in the array:  ");
+    printf("\nSmallest number in the array:  ");
     int smll;
     smll=array[0];
     for(i=1;i<size;i++){
@@ -25,5 +25,14 @@ int main()
             smll=array[i];
     }
     printf("%d",smll);
+     //Find the largest number in the array
+    printf("\nLargest number in the array:  ");
+    int lrg;
+    lrg=array[0];
+    for(i=1;i<size;i++){
+        if(array[i]>lrg)
+            lrg=array[i];
+    }
+    printf("%d",lrg);
     
 }
