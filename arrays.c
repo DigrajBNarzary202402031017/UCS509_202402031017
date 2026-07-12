@@ -6,7 +6,7 @@ int main()
     printf("Enter the size of the array:- ");
     scanf("%d",& size);
     int array[size];
-    printf("Enter array elements:\n");
+    printf("\nEnter array elements:\n");
     for(i=0;i<size;i++){
         printf(":-");scanf("%d",& array[i]);
     }
@@ -16,6 +16,7 @@ int main()
         printf("%d ",array[i]);
     }
     printf("]");
+   
     //Find the smallest number in the array
     printf("\n\nSmallest number in the array:  ");
     int smll;
@@ -25,7 +26,8 @@ int main()
             smll=array[i];
     }
     printf("%d",smll);
-     //Find the largest number in the array
+    
+    //Find the largest number in the array
     printf("\n\nLargest number in the array:  ");
     int lrg;
     lrg=array[0];
@@ -34,6 +36,7 @@ int main()
             lrg=array[i];
     }
     printf("%d",lrg);
+    
     //Duplicate number in the array
     printf("\n\nDuplicate numbers in the array:");
     int j,dupli,flag,reccure;
@@ -58,11 +61,12 @@ int main()
             printf("\n%d ",dupli);printf("- %d duplicate(s).",flag-1);
         }
         else{
-            printf("\n%d ",dupli);printf("- no duplicates.");
+            printf("\n%d ",dupli);printf("- no duplicate(s).");
         }
     }  
+    
     //Reverse the array
-    printf("\nReverse of the array:[ ");
+    printf("\n\nReverse of the array:[ ");
     for(i=size-1;i>=0;i--){
        printf("%d ",array[i]); 
     }
