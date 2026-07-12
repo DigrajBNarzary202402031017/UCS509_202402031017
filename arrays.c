@@ -1,6 +1,7 @@
 #include<stdio.h>
 int main()
 {
+    //Entering and printing values of an array 
     int size,i;
     printf("Enter the size of the array:\n");
     printf(":-");scanf("%d",& size);
@@ -14,6 +15,15 @@ int main()
     for(i=0;i<size;i++){
         printf("%d ",array[i]);
     }
-    printf("]");
-
+    printf("]\n");
+    //Find the smallest number in the array
+    printf("Smallest number in the array:  ");
+    int smll;
+    smll=array[0];
+    for(i=1;i<size;i++){
+        if(array[i]<smll)
+            smll=array[i];
+    }
+    printf("%d",smll);
+    
 }
