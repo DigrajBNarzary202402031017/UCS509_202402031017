@@ -33,6 +33,7 @@ int main()
         }
     }
 
+    
     //Finding duplicates in a 2D array and diaplaying it's count with it's index
     printf("\n");
     int flag,dup,k,l,recount;
