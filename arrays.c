@@ -37,7 +37,7 @@ int main()
     }
     printf("%d",lrg);
     
-    //Duplicate number in the array
+    //Duplicate in the array
     printf("\n\nDuplicate numbers in the array:");
     int j,dupli,flag,reccure;
     for(i=0;i<size;i++){

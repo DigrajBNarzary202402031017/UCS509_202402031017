@@ -34,9 +34,10 @@ int main()
     }
 
     
-    //Finding duplicates in a 2D array and diaplaying it's count with it's index
+    //Finding duplicates in a 2D array and displaying it's count along with it's index
     printf("\n");
-    int flag,dup,k,l,recount;
+    int flag,dup,k,l,recount,Total_dups;
+    Total_dups=0;
     for (i=0;i<siz_row;i++){
         for (j=0;j<siz_colum;j++){
             dup=array[i][j];
@@ -59,12 +60,23 @@ int main()
                             flag+=1;
                     }
                 }
-                if(flag>1)
-                    printf("\n%d - %d duplicate(s)",dup,flag-1);
-                else
-                    printf("\n%d - no duplicate(s)",dup);
+            if(flag>1){
+                printf("\n%d - %d duplicate(s)",dup,flag-1);
+                printf(" Index of the dup(s): ");
+                for (k=i;k<siz_row;k++){
+                    for (l=j;l<siz_colum;l++){
+                        if(array[k][l]==dup){
+                            printf("(%d,%d), ",k,l);
+                            Total_dups+=1;
+
+                            }
+                        }
+                    }
+                }
+                
             }
         }
 
     }
+    printf("\n\nTotal dups in the array: %d",Total_dups); 
 }
